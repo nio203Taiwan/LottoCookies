@@ -1,0 +1,5 @@
+{
+  "name": "點心抽獎樂透",
+  "description": "一個轉動的輪盤抽獎系統，根據獎品數量比例分配面積，抽中後數量會減少。",
+  "requestFramePermissions": []
+}
